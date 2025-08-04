@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<services date="2025-08-04T10:00:00+05:00">
+  <service>
+    <name>Создание резюме</name>
+    <url>https://victory.resume.tilda.ws#resume</url>
+    <price>
+      <value>1599</value>
+      <currency>RUB</currency>
+    </price>
+    <description>Создание профессионального резюме. Цена: от 1599 ₽. Онлайн-услуга.</description>
+  </service>
+</services>
